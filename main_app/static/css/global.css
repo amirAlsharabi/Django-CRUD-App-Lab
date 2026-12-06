@@ -1,10 +1,16 @@
-body {
-    margin: 0;
-    font-family: system-ui, sans-serif;
-    background: #f9fafb;
-    color: #111827;
+* {
+    box-sizing: border-box;
 }
 
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, sans-serif;
+    background: #f9fafb;
+    color: #111827;
+    line-height: 1.5;
+}
+
+/* Navbar */
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -42,22 +48,127 @@ body {
     color: #6b7280;
 }
 
-.btn-logout {
+/* Main Layout */
+.container {
+    max-width: 760px;
+    margin: 32px auto;
+    padding: 0 20px;
+}
+
+h1, h2 {
+    margin-top: 0;
+    color: #111827;
+}
+
+h2 {
+    margin-top: 28px;
+    font-size: 1.25rem;
+}
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Lists (Workouts & Exercises) */
+main ul {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+main li {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+main li a:first-child {
+    margin-right: auto;
+    font-weight: 500;
+}
+
+/* Action links row on detail page */
+main div {
+    display: flex;
+    gap: 14px;
+    margin: 16px 0;
+}
+
+/* Forms & Auth Cards */
+.card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 24px;
+    max-width: 420px;
+    margin: 24px auto;
+}
+
+main form p {
+    margin: 0 0 14px;
+}
+
+label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 4px;
+    color: #374151;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    background: #ffffff;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* Buttons */
+button {
     background: #111827;
     color: #ffffff;
     border: none;
-    padding: 6px 12px;
+    padding: 8px 14px;
     border-radius: 6px;
     cursor: pointer;
     font-size: 0.9rem;
+    font-weight: 500;
 }
 
-.btn-logout:hover {
+button:hover {
     background: #374151;
 }
 
-.container {
-    max-width: 800px;
-    margin: 32px auto;
-    padding: 0 20px;
+.helptext {
+    display: block;
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin-top: 4px;
 }
