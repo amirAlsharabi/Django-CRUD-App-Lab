@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h1>My Workouts</h1>
+    <a href="{% url 'workout_create' %}">Add Workout</a>
+
+    <ul>
+        {% for workout in workouts %}
+            <li>
+                <a href="{% url 'workout_detail' workout.pk %}">
+                    {{ workout.title }} - {{ workout.date }} ({{ workout.duration_minutes }} min)
+                </a>
+                {% if workout.is_completed %} - Completed{% endif %}
+            </li>
+        {% empty %}
+            <li>No workouts yet.</li>
+        {% endfor %}
+    </ul>
+{% endblock %}
